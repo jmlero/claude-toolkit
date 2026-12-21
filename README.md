@@ -87,6 +87,7 @@ Plugins I use or recommend from other sources.
 | **codegraph** | Code knowledge graph alternative — no Python needed (pure Node/npx). Simpler setup, fewer features. Use this if you can't install Python. | `npx @colbymchenry/codegraph` then `codegraph init --index` | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) |
 | **backlog** | Markdown-native task manager & Kanban visualizer for any Git repo. Spec-driven AI development with CLI, web UI, and MCP integration. | `npm i -g backlog.md` | [MrLesk/Backlog.md](https://github.com/MrLesk/Backlog.md) |
 | **context7** | Pulls up-to-date, version-specific library docs and code examples straight from the source into your prompt. No more outdated training data. | `npx ctx7 setup` | [upstash/context7](https://github.com/upstash/context7) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 > **Note:** MCP servers are not plugins. They register in `~/.claude.json` and expose tools directly to Claude Code.
 
